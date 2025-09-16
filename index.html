@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="css/styles.css">
+   <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Open+Sans&family=Source+Serif+4:opsz@8..60&display=swap"
+      rel="stylesheet">
+   <title>Typ Top</title>
+</head>
+
+<body>
+   <header>
+      <h1>Typ Top</h1>
+   </header>
+   <main>
+      <div class="main__page">
+         <div class="page__login">
+            <label for="inpMail">Enter your email:</label>
+            <input type="email" id="inpMail" required>
+            <button type="button" id="btnSubmit">SUBMIT</button>
+            <div id="gravatar"></div>
+         </div>
+         <div class="page__box">
+            <div id="quoteDisplay"></div>
+            <textarea id="inpTxt"></textarea>
+            <div class="controls">
+               <button type="button" id="btnStop">STOP</button>
+               <button type="button" id="btnHard">HARD</button>
+            </div>
+         </div>
+         <div class="results">
+            <div id="stats"></div>
+            <div id="leaderboard">
+               <h2>Leaderboard</h2>
+               <ol id="leaderboardList"></ol>
+               <button type="button" id="btnClear">CLEAR</button>
+            </div>
+         </div>
+      </div>
+   </main>
+   <footer>
+      <p>
+         <small>Made by Teoman Liman, 2024</small>
+      </p>
+   </footer>
+
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+   <script src="js/script.js"></script>
+</body>
+
+</html>
